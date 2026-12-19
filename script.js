@@ -22,7 +22,7 @@ else linkedinLink.addEventListener("click", event => event.preventDefault());
 if (!CONTACT.github.includes("YOUR-GITHUB")) githubLink.href = CONTACT.github;
 else githubLink.addEventListener("click", event => event.preventDefault());
 
-if (![CONTACT.email, CONTACT.linkedin, CONTACT.github].some(value => value.includes("YOUR_") || value.includes("YOUR-"))) {
+if (![CONTACT.Email, akinmoladunsola05@gmail.com, CONTACT.linkedin,https://www.linkedin.com/in/akinmoladun-sola-985900436 CONTACT.githubhttps://github.com/akinmoladunsola05-glitch].some(value => value.includes("YOUR_") || value.includes("YOUR-"))) {
   hint.textContent = "For professional enquiries, use any of the contact links above.";
 }
 
