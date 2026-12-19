@@ -1,8 +1,8 @@
 // Update these values with your real public contact links before publishing.
 const CONTACT = {
-  email: "YOUR_EMAIL@example.com",
-  linkedin: "https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/",
-  github: "https://github.com/YOUR-GITHUB-USERNAME"
+  email: "akinmoladunsola05@gmail.com
+  linkedin: "https://www.linkedin.com/in/akinmolaun-sola-985900436/
+  github: "https://github.com/akinmoladunsola05-glitch
 };
 
 document.getElementById("year").textContent = new Date().getFullYear();
